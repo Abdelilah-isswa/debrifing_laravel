@@ -6,7 +6,7 @@ services:
     build:
       context: .
       dockerfile: docker/Dockerfile
-    # container_name: laravel_app
+    # container_name: debrifinglaravel-web-1
     working_dir: /var/www
     volumes:
       - ./src:/var/www
@@ -32,7 +32,7 @@ services:
     image: postgres:17
     # container_name: laravel_postgres
     environment:
-      POSTGRES_DB: laravel_db
+      POSTGRES_DB: laravel_deb
       POSTGRES_USER: laravel_user
       POSTGRES_PASSWORD: password123
     ports:
